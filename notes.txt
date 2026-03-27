@@ -1,0 +1,45 @@
+                  ____________________________________________________________________________________________
+
+                                 React :        Advanced Frontend Application Library
+                  ____________________________________________________________________________________________               
+
+
+    1.Basic concept of React:
+       - React app is a collection of a different libraries 
+       - React app is consist of different components , which are used to display contents browser.
+        in react app , all coponents are arranged in a tree structure.
+       - pure js functions used to build components,it returns how to display contentsin browser. , pure
+        functions are capable of doing one task with help of its arguments. functions without side effects.
+       - Declarative approach 
+       - virtual DOM : light weight memory representation of real DOM 
+       - Babel Library : used to display contents in browser .
+       - JSX(javascript  XML): JS extention for writing html code in javascript, used to 
+        display content in browser
+             -JSX elements : eg:  const heading =<h1> Heading1 </h1>
+             -Rules for using JSX
+                -Every JSX element must be inside a single tag. parent can be only a container tag(div,article,section,....)
+                 or React fragment(<> </>)   
+                - In JSXwe have use `camelcase` to write contents : eg:frontSize
+                - Every JSX tag must has a closing tag. if a tag contains then :
+                  <startingTag> content </closingTag> , if tag has no content : <startingTag> </closingTag> 
+                  or we can also use self closing Tag ( <starting tag/> ) as well 
+                        -Instead of attribute class use `className` in JSX
+                        - Instead of attribute `for` use `htmlFor` in jsx
+                        - In jsx can ditectly pass js code inside a curly braces , eg:{js code}
+    2.React app creation :
+        - CRA (using create-react-app command)
+        - installing vite globally : tool for building web Application
+                 - npm i -g create-vite
+                 - react app creation using vite : npm create vite@latest reactAppName -- --template react 
+
+   17.data sharing between  components in react:
+       - state Lifting : data sharing is using props . we will create a state in common parent of data to be shared components share state      updation function on component on another state
+
+
+      ---------------------------------------------------------------------------------------------------------------------------
+                                          JSON server creation 
+      ---------------------------------------------------------------------------------------------------------------------------                  
+
+ 
+
+       
